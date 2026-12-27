@@ -1,0 +1,22 @@
+#define IDI_FOLDER 101
+#define IDI_PAUSED 102
+
+#define IDS_NAME 110
+#define IDS_GUIDE 111
+#define IDS_HELP 112
+#define IDS_PAUSE 113
+#define IDS_RESUME 114
+#define IDS_EXIT 115
+#define IDS_ERROR 116
+#define IDS_INTRO 117
+#define IDS_STATUS 120
+#define IDS_HOVER 140
+#define IDS_AUTO 141
+#define IDS_REPAIR 142
+#define IDS_AUTOERROR 143
+#define IDS_SETTINGS 144
+#define IDS_REMOVE 145
+#define IDS_HOVERERROR 146
+#define IDS_ABOUT 147
+#define IDS_ABOUT_TEXT 148
+
